@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Favorite Assistant",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Favorite 个人导航网站助手，支持多平台部署，快速保存书签",
 
   "permissions": [
@@ -10,8 +10,7 @@
   ],
 
   "host_permissions": [
-    "http://*/*",
-    "https://*/*"
+    "https://*/api/*"
   ],
 
   "background": {
